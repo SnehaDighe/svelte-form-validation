@@ -1,0 +1,13 @@
+node_modules
+/.vite
+/build
+/dist
+/.env
+/.env.local
+/.env.*.local
+.DS_Store
+*.pem
+.playwright
+/test-results
+/playwright-report
+/playwright/.cache

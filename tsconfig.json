@@ -1,0 +1,22 @@
+{
+	"compilerOptions": {
+		"moduleResolution": "bundler",
+		"target": "ES2020",
+		"useDefineForClassFields": true,
+		"lib": ["ES2020", "DOM", "DOM.Iterable"],
+		"module": "ESNext",
+		"skipLibCheck": true,
+
+		/* Bundler mode */
+		"resolveJsonModule": true,
+		"allowJs": true,
+		"strict": true,
+		"noEmit": true,
+		"isolatedModules": true,
+
+		/* svelte-check types */
+		"types": ["svelte"]
+	},
+	"include": ["src/**/*.ts", "src/**/*.svelte"],
+	"references": [{ "path": "./tsconfig.node.json" }]
+}
